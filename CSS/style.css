@@ -91,9 +91,11 @@ color: #C76526;
 }
 
 .hero-h1 {
+  position: relative;
   font-family:'Bowlby One' ;
   font-size: 54px;
   line-height: 1;
+  z-index: 1;
 }
 
 .backdrop-text {
@@ -113,26 +115,22 @@ color: #C76526;
 .backdrop-text.bg-text2 { 
   right: 0;
   writing-mode: vertical-lr;
-  
-}
-
-.bg-text2 {
   transform: rotate(180deg);
 }
 
 .hero-image-wrapper {
   position: relative;
-  display: inline-block;
   margin-top: -140px;
-  z-index: 1;
+  z-index: 2;
 }
 
 .hero-photo {
   height: 700px;
 }
 
-.lime-card {
-  margin-top: -80px;
+.about-card {
+  position: relative;
+  margin-top: -30px;
   background-color: #D1EF53;
   color: #121212;
   border-radius: 16px;
@@ -141,16 +139,16 @@ color: #C76526;
   grid-template-columns: 1fr 2fr;
   gap: 32px;
   align-items: center;
-   z-index: 2;
+  z-index: 10;
 }
 
-.lime-card-title {
+.about-card-title {
   font-family: 'Archivo Black', sans-serif;
   font-size: 36px;
   line-height: 1.05;
 }
 
-.lime-card-text {
+.about-card-text {
   font-size: 15px;
   font-weight: 500;
   line-height: 1.6;
