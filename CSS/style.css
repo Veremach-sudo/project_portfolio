@@ -4,19 +4,39 @@
   padding: 0;
 }
 
+:root {
+  --body: #1E1E1E ;
+  --body-color: #F5F5F5;
+  --header: rgb(30, 30, 30 / 0.005);
+  --nav: #F5F5F5;
+  --nav-active: #C76526;
+  --btn-nav: #C76526;
+  --btn-nav-color: #1E1E1E;
+  --backdrop-text: rgba(255, 255, 255, 0.05);
+  --about-card: #D1EF53;
+  --about-card-color: #121212;
+  --skills-bar: #4D4D4D;
+  --skill-badge: #A0A0A0;
+}
+
 body {
-  background-color: #1E1E1E;
-  color: #F5F5F5;
+  background-color:var(--body);
+  color: var(--body-color);
   font-family: 'Inter', sans-serif;
   line-height: 1.5;
   overflow-x: hidden;
+  
 }
 
 .container {
   max-width: 1140px;
   margin: 0 auto;
   padding: 0 24px;
+
+
 }
+
+
 
 /* Навигация */
 
@@ -24,16 +44,19 @@ header {
   padding: 12px 0;
   position: sticky;
   top: 0;
-  background:#121212E6;
+  background: var(--header);
   backdrop-filter: blur(10px);
+  outline: 1px solid #4D4D4D;
   z-index: 100;
-  
 }
 
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+   max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
 }
 
 .logo img {
@@ -49,7 +72,7 @@ nav {
 }
 
 nav a {
-  color: #F5F5F5;
+  color: var(--nav);
   font-family: 'Bowlby One', sans-serif;
   text-decoration: none;
   font-size: 13px;
@@ -62,12 +85,12 @@ nav a:hover {
 }
 
 nav a:active {
-color: #C76526;
+color: var(--nav-active);
 }
 
 .btn-nav {
-  background-color: #C76526;
-  color: #121212;
+  background-color: var(--btn-nav);
+  color: var(--btn-nav-color);
   padding: 8px 16px;
   font-family: 'Bowlby One', sans-serif;
   font-size: 12px;
@@ -100,10 +123,11 @@ color: #C76526;
 
 .backdrop-text {
   position: absolute;
+  user-select: none;
   font-size: 150px;
   font-weight: 400;
   font-family: 'Bowlby One';
-  color: rgba(255, 255, 255, 0.04);
+  color: var(--backdrop-text);
   margin-top: -100px;
   line-height:1;
 }
@@ -131,8 +155,9 @@ color: #C76526;
 .about-card {
   position: relative;
   margin-top: -30px;
-  background-color: #D1EF53;
-  color: #121212;
+  cursor: default;
+  background-color: var(--about-card);
+  color: var(--about-card-color);
   border-radius: 16px;
   padding: 40px;
   display: grid;
@@ -155,10 +180,10 @@ color: #C76526;
 }
 
 .skills-bar {
+  cursor: default;
   backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
   border-radius: 12px;
-  outline: 2px solid #E9E3DC;
+  outline: 2px solid var(--skills-bar);
   padding: 16px 24px;
   margin-top: 16px;
   display: flex;
@@ -170,9 +195,40 @@ color: #C76526;
 .skill-badge {
   font-weight: 700;
   font-size: 14px;
-  color: #A0A0A0;
+  color: var(--skill-badge);
 }
 
 .quotes {
-  background: #000;
+  font-size: 128px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  background-color: #111111;
+  font-family: 'Bowlby One';
+  padding: 50px;
+  text-align: center;
+  margin-top: 87px;
+}
+
+.quotes-text {
+  color: #EAE4D7;
+  font-weight: 400;
+  font-size: 128px;
+}
+
+.auther {
+  font-family: 'Geo';
+  font-weight: 400;
+  font-size: 40px;
+}
+
+span {
+  color: transparent;
+  -webkit-text-stroke: 1.5px #EAE4D7;
+}
+
+.border-quotes {
+  border-bottom: 5px solid #FFFFFF;
+  padding-bottom: 60px;
+  margin-bottom: 60px;
 }
