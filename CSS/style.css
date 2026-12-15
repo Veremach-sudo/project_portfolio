@@ -20,12 +20,16 @@
 }
 
 body {
-  background-color:var(--body);
+  background-color: var(--body);
+  background-image: url(../IMG/Background.svg); /* укажи своё имя файла */
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: 1140px auto;
   color: var(--body-color);
   font-family: 'Inter', sans-serif;
   line-height: 1.5;
   overflow-x: hidden;
-  
+  z-index: 0;
 }
 
 .container {
@@ -75,7 +79,7 @@ nav a {
   color: var(--nav);
   font-family: 'Bowlby One', sans-serif;
   text-decoration: none;
-  font-size: 13px;
+  font-size: 13.5px;
   font-weight: 900;
   letter-spacing: 0.5px;
 }
@@ -93,7 +97,7 @@ color: var(--nav-active);
   color: var(--btn-nav-color);
   padding: 8px 16px;
   font-family: 'Bowlby One', sans-serif;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 900;
   border: none;
   border-radius: 4px;
@@ -111,6 +115,9 @@ color: var(--nav-active);
   position: relative;
   margin: 40px 0;
   text-align: center;
+  background-image: url(/IMG/Scroll.svg);
+  background-repeat: no-repeat;
+  background-position: 60px;
 }
 
 .hero-h1 {
@@ -153,6 +160,7 @@ color: var(--nav-active);
 }
 
 .about-card {
+  display: grid;
   position: relative;
   margin-top: -30px;
   cursor: default;
@@ -160,7 +168,6 @@ color: var(--nav-active);
   color: var(--about-card-color);
   border-radius: 16px;
   padding: 40px;
-  display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 32px;
   align-items: center;
@@ -185,7 +192,7 @@ color: var(--nav-active);
   border-radius: 12px;
   outline: 2px solid var(--skills-bar);
   padding: 16px 24px;
-  margin-top: 16px;
+  margin-top: 2px;
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
@@ -199,15 +206,18 @@ color: var(--nav-active);
 }
 
 .quotes {
+  user-select: none;
   font-size: 128px;
   display: flex;
   flex-direction: column;
   gap: 40px;
   background-color: #111111;
   font-family: 'Bowlby One';
-  padding: 50px;
+  padding-top: 50px;
+  padding-bottom: 50px;
   text-align: center;
   margin-top: 87px;
+  line-height: 1;
 }
 
 .quotes-text {
@@ -228,7 +238,156 @@ span {
 }
 
 .border-quotes {
-  border-bottom: 5px solid #FFFFFF;
+  display: block;
+  border-bottom: 1px solid #FFFFFF;
+  width: 100%;
   padding-bottom: 60px;
   margin-bottom: 60px;
+}
+
+
+
+.recent-projects {
+  padding: 60px 0 80px;
+  background-image: url(../IMG/Designs.svg);
+  background-position: top 120px;
+  background-size: cover;
+  background-position: center;
+
+}
+
+.title-rp {
+  background-color: var(--about-card);
+  color: var(--about-card-color);
+  border-radius: 16px;
+  padding: 24px 32px;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.title-rp h2 {
+ font-family: 'Bowlby One', sans-serif;
+ font-size: 36px;
+ line-height: 1;
+ letter-spacing: 1px; 
+}
+
+.card-project {
+  
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  margin-top: 27px;
+  background: rgba(233, 227, 220, 0.05);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  border-color: 3px var(--skills-bar);
+  transition: transform 0.3s ease;
+  outline: 2px solid var(--skills-bar);
+}
+
+.card-project:hover {
+  transform: translateY(-5px);
+}
+
+.pr-photo {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pr-photo img {
+  outline: 2px solid var(--skills-bar);
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 24px;
+}
+
+.pr-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 40px 40px 20px;
+}
+
+.pr-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.pr-title {
+  font-family: 'Archivo Black', 'Bowlby One', sans-serif;
+  font-size: 36px;
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.pr-category {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 800;
+  color: #C4F000;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.pr-icon-tx {
+  background-color: #2C2C2C;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.pr-text {
+  font-size: 16px;
+  color: #D4D4D4;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+.scroll-section {
+  padding-bottom: 104px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.scroll {
+  white-space: nowrap;
+  padding: 20px 0;
+  margin-bottom: 40px;
+  background-image: url(/IMG/Lines.svg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.scroll_zone {
+  display: flex;
+  animation: Scroll_k 18s linear infinite;
+}
+
+.scroll_tx {
+  font-family: "Bowlby One";
+  text-transform: uppercase;
+  color: var(--about-card);
+  padding-right: 48px;
+  font-size: 110px;
+}
+
+@keyframes Scroll_k {
+  0% {transform: translateX(0);}
+  100% {transform: translateX(-50%);}
+}
+
+.cta {
+  font-family: "Bowlby One";
+  font-size: 70px;
+  margin-bottom: 24px;
 }
