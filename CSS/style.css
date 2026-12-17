@@ -7,7 +7,7 @@
 :root {
   --body: #1E1E1E ;
   --body-color: #F5F5F5;
-  --header: rgb(30, 30, 30 / 0.005);
+  --header: rgb(30, 30, 30, 0.005);
   --nav: #F5F5F5;
   --nav-active: #C76526;
   --btn-nav: #C76526;
@@ -305,7 +305,8 @@ color: var(--nav-active);
 .recent-projects {
   padding: 60px 0 80px;
   background-image: url(/IMG/Designs\(3\).svg);
-  background-position: top 120px;
+  background-position:120px;
+  background-position: top;
   background-size: contain;
   background-repeat: no-repeat;
 }
@@ -317,6 +318,7 @@ color: var(--nav-active);
   padding: 24px 32px;
   text-align: center;
   margin-bottom: 32px;
+  margin-top: 32px;
 }
 
 .title-rp h2 {
@@ -615,6 +617,8 @@ footer {
   width: 100%;
   padding: 120px 20px;
 }
+
+/* СТРАНИЦА ABOUT */
 
 
 .page-head {
