@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="CSS/media.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,6 +49,7 @@
           <img src="IMG/hero-photo2.png" alt="Kirubakaran Saravanan" class="hero-photo">
         </div>
 
+        <!-- Карта about -->
         <div class="about-card">
           <h2 class="about-card-title">О СЕБЕ</h2>
           <p class="about-card-text">
@@ -57,6 +59,7 @@
           </p>
         </div>
 
+        <!-- Скилы about карты -->
         <div class="skills-bar">
           <p class="skill-badge">Figma</p>
           <p class="skill-badge">HTML5</p>
@@ -65,47 +68,58 @@
         </div>
 
         
-        <!-- боковой текст Hero-->
+        <!-- боковая панель Hero -->
         <div class="hero-prof">
           <div class="prof-item">
-            <img src="" alt="">
-            <a href=""></a>
+            <img src="IMG/icons/designer.svg" alt="" class="prof-icon">
+            <div class="prof-text">
+              <p class="prof-title">UI/UX</p>
+              <p class="prof-sub">DESIGNER</p>
+            </div>
           </div>
 
           <div class="prof-item">
-            <img src="" alt="">
-            <a href=""></a>
+            <img src="IMG/icons/web.svg" alt="" class="prof-icon">
+            <div class="prof-text">
+              <p class="prof-title">WEB</p>
+              <p class="prof-sub">DESIGNER</p>
+            </div>
           </div>
 
           <div class="prof-item">
-            <img src="" alt="">
-            <a href=""></a>
+            <img src="IMG/icons/film.svg" alt="" class="prof-icon">
+            <div class="prof-text">
+              <p class="prof-title">FILM</p>
+              <p class="prof-sub">MAKER</p>
+            </div>
           </div>
         </div>
+
       </div>
     </section>
 
-    
+    <!-- Секция цитат -->
     <section class="quotes">
       
         <div class="quotes-card border-quotes">
-          <p class="quote-text">Good programmers write <span>code</span> that humans can understand.</p>
+          <p class="quote-text">Good programmers write <span class="span-quotes">code</span> that humans can understand.</p>
           <p class="auther">Martin Fowler.</p>
         </div>
         
         <div class="quotes-card border-quotes">
-          <p class="quote-text"><span>Simplicity</span> is prerequisite for reliability.</p>
+          <p class="quote-text"><span class="span-quotes">Simplicity</span> is prerequisite for reliability.</p>
           <p class="auther">Edsger Dijkstra.</p>
         </div>
 
         <div class="quotes-card">
-          <p class="quote-text">Many of you are <span>familiar with the virtues of a programmer; </span>
+          <p class="quote-text">Many of you are <span class="span-quotes">familiar with the virtues of a programmer; </span>
             there are three of them, and of course they are: <span>laziness, impatience and hubris.</span></p>
           <p class="auther">Larry Wall.</p>
         </div>
       
     </section>
 
+    <!-- Секция проектов в home -->
     <section class="recent-projects">
       <div class="container">
 
@@ -115,12 +129,13 @@
 
         <div class="project-list">
 
+              <!-- 1 Карточка -->
               <div class="card-project">
                 <div class="pr-photo">
                     <img src="IMG/image.png" alt="Макет сайта Portfolio на ноутбуке">
                 </div>
 
-                
+                <!-- 1 карточка -->
                 <div class="pr-info">
                     <div class="pr-header">
                         <div>
@@ -140,7 +155,7 @@
                 </div>
               </div>
 
-    
+              <!-- 2 карточка -->
               <div class="card-project">
                 <div class="pr-photo">
                     <img src="IMG/8115c1306f16bbb6566db22331adeacf9.jpg" alt="Макет сайта CLICKER SITE на ноутбуке">
@@ -170,53 +185,58 @@
 
     </section>
 
-    
-      <div class="scroll-section">
+      <!-- секция с движущимся именем -->
+      <section class="scroll-section">
         <div class="scroll">
           <div class="scroll_zone">
             <p class="scroll_tx">BAZARALIEV KASYMZHAN BAZARALIEV KASYMZHAN BAZARALIEV KASYMZHAN</p>
             <p class="scroll_tx">BAZARALIEV KASYMZHAN BAZARALIEV KASYMZHAN BAZARALIEV KASYMZHAN</p>
           </div>
         </div>
+      </section>
 
+      <!-- секция CTA -->
+      <section class="cta-section">
         <div class="container">
           <h2 class="cta">WORKING ON<br>MORE PROJECTS...</h2>
           <a href="projects.html" class="btn_cta">VIEW ALL</a>
         </div>
-      </div>
-    
+      </section>
+      
 
     <footer>
-      
-      <div>
-        <div>
-          <h2></h2>
-          <p></p>
-          <p></p>
-        </div>
-      </div>
-
-      <div>
-        <h3></h3>
-        <ul>
-          <li><a href=""></a></li>
-          <li><a href=""></a></li>
-          <li><a href=""></a></li>
-        </ul>
-      </div>
-
-      <div>
+      <div class="container-footer">
         <div>
           <div>
-            <a href=""><i></i></a>
-            <a href=""><i></i></a>
-            <a href=""><i></i></a>
-            <a href=""><i></i></a>
-            <a href=""><i></i></a>
+            <h2 class="footer-logo">BAZARALIEV <br> KASYMZHAN.</h2>
+            <p class="footer-tx">Начинающий программист и студент 2-го курса колледжа КПОТ в Челябинске. Создаю современные, удобные сайты и продуманные цифровые продукты.</p>
+            <p class="footer-copyright">BAZARALIEV KASYMZHAN - Copyright © 2026</p>
           </div>
         </div>
-        <a href=""></a>
+
+        <div>
+          <h3 class="footer-title">SITEMAP</h3>
+          <ul class="footer-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social">
+          <div>
+            <h3 class="footer-title">Follow me on</h3>
+            <div class="social-icon">
+              <a href=""><img src="IMG/icons/discord_icon_195948.svg" alt="на данный момент нет"></a>
+              <a href="https://github.com/Veremach-sudo"><img src="IMG/icons/github-sign_icon-icons.com_73545.svg" alt=""></a>
+              <a href=""><img src="IMG/icons/telegram_icon_131945.svg" alt="на данный момент нет"></a>
+              <a href="https://vk.ru/bazaralievk"><img src="IMG/icons/vk-social-network-logo_icon-icons.com_73339.svg" alt=""></a>
+            </div>
+          </div>
+          <button class="footer-btn">CONTACT ME</button>
+        </div>
       </div>
+      
     </footer>
 
   </main>

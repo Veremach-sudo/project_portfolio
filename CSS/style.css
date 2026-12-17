@@ -17,11 +17,12 @@
   --about-card-color: #121212;
   --skills-bar: #4D4D4D;
   --skill-badge: #A0A0A0;
+  --approach-columns: rgba(233, 227, 220, 0.05);
 }
 
 body {
   background-color: var(--body);
-  background-image: url(../IMG/Background.svg); /* укажи своё имя файла */
+  background-image: url(../IMG/Background.svg);
   background-repeat: no-repeat;
   background-position: top center;
   background-size: 1140px auto;
@@ -29,7 +30,7 @@ body {
   font-family: 'Inter', sans-serif;
   line-height: 1.5;
   overflow-x: hidden;
-  z-index: 0;
+  z-index: -1;
 }
 
 .container {
@@ -58,7 +59,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-   max-width: 1140px;
+  max-width: 1140px;
   margin: 0 auto;
   padding: 0 24px;
 }
@@ -149,6 +150,60 @@ color: var(--nav-active);
   transform: rotate(180deg);
 }
 
+
+.hero-prof {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  margin-right: 30px;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: flex-end;
+  gap: 24px;           
+  z-index: 3;
+}
+
+.prof-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.prof-icon {
+  width: 20px;
+  height: 20px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.prof-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  text-align: left;
+}
+
+.prof-title {
+  font-family: 'Bowlby One', sans-serif;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  color: #F5F5F5;
+  text-transform: uppercase;
+}
+
+.prof-sub {
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #A0A0A0;
+  text-transform: uppercase;
+}
+
 .hero-image-wrapper {
   position: relative;
   margin-top: -140px;
@@ -232,7 +287,7 @@ color: var(--nav-active);
   font-size: 40px;
 }
 
-span {
+.span-quotes {
   color: transparent;
   -webkit-text-stroke: 1.5px #EAE4D7;
 }
@@ -249,11 +304,10 @@ span {
 
 .recent-projects {
   padding: 60px 0 80px;
-  background-image: url(../IMG/Designs.svg);
+  background-image: url(/IMG/Designs\(3\).svg);
   background-position: top 120px;
-  background-size: cover;
-  background-position: center;
-
+  background-size: contain;
+  background-repeat: no-repeat;
 }
 
 .title-rp {
@@ -361,19 +415,15 @@ span {
 .scroll {
   white-space: nowrap;
   padding: 20px 0;
-  margin-bottom: 40px;
-  background-image: url(/IMG/Lines.svg);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
 }
 
 .scroll_zone {
   display: flex;
-  animation: Scroll_k 18s linear infinite;
+  animation: Scroll_name 18s linear infinite;
 }
 
 .scroll_tx {
+  overflow: visible; 
   font-family: "Bowlby One";
   text-transform: uppercase;
   color: var(--about-card);
@@ -381,13 +431,427 @@ span {
   font-size: 110px;
 }
 
-@keyframes Scroll_k {
+@keyframes Scroll_name {
   0% {transform: translateX(0);}
   100% {transform: translateX(-50%);}
 }
 
+.cta-section {
+  text-align: center;
+  position: relative;
+  width: 100%;
+  padding: 120px 20px;
+  background-image: url(/IMG/Lines.svg);
+  background-size: 100% auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: visible; 
+}
+
 .cta {
+  justify-content: center;
+  display: flex;
+  text-align: center;
   font-family: "Bowlby One";
   font-size: 70px;
   margin-bottom: 24px;
+}
+
+.btn_cta {
+  background-color: var(--about-card);
+  color: var(--btn-nav-color);
+  padding: 21px 51px;
+  font-family: 'Bowlby One', sans-serif;
+  font-size: 13.5px;
+  font-weight: 900;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+footer {
+  background-color: var(--btn-nav);
+  color: var(--about-card-color);
+  border-radius: 30px;
+  padding: 48px 56px;
+  margin: 60px auto;
+  max-width: 1140px;
+  font-family: 'Inter', sans-serif;
+  color: var(--body);
+}
+
+.container-footer {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.footer-logo {
+  font-family: 'Bowlby One', sans-serif;
+  font-size: 28px;
+  line-height: 1.05;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.footer-tx {
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 320px;
+  margin-bottom: 32px;
+}
+
+.footer-copyright {
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.footer-title {
+  font-family: 'Bowlby One', sans-serif;
+  font-size: 14px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 16px;
+}
+
+.footer-nav {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  
+}
+
+.footer-nav li a {
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  color: var(--body);
+}
+
+.footer-nav li a:hover {
+  opacity: 0.7;
+}
+
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  height: 100%;
+}
+
+.footer-social .footer-title {
+  text-align: right;
+  margin-bottom: 12px;
+}
+
+.social-icon {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.social-icon a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: transparent;
+  transition: transform 0.2s;
+}
+
+.social-icon a:hover {
+  transform: translateY(-2px);
+}
+
+.social-icon a img {
+  display: block;
+  width: 24px;
+  height: 24px; 
+}
+
+.footer-btn {
+  background: transparent;
+  border: 1px solid var(--body);
+  padding: 14px 70px;
+  font-family: 'Bowlby One', sans-serif;
+  cursor: pointer;
+  font-size: 13px; 
+  border-radius: 8px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  transition: background 0.25s, color 0.25s;
+}
+
+.footer-btn:hover {
+  background: var(--body);
+  color: var(--btn-nav);
+}
+
+
+/* СТРАНИЦА PROJECTS */
+
+.projects {
+  background-image: url(../IMG/Background.svg);
+  background-repeat: no-repeat;
+  background-size: 1140px auto;
+  background-position: center bottom;   /* вместо top center */
+}
+
+
+.cta-projectd {
+  text-align: center;
+  position: relative;
+  width: 100%;
+  padding: 120px 20px;
+}
+
+
+.page-head {
+  margin-top: 32px;
+}
+
+.about-hero {
+  margin-top: 24px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.about-photo {
+  border-radius: 16px;
+  overflow: hidden;
+  outline: 2px solid var(--skills-bar);
+  background: #222;
+}
+
+.about-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-bio {
+  background: rgba(233, 227, 220, 0.05);
+  backdrop-filter: blur(12px);
+  outline: 2px solid var(--skills-bar);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.about-bio p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #D4D4D4;
+}
+
+.about-bio strong {
+  color: #fff;
+  font-weight: 700;
+}
+
+.hl {
+  color: var(--about-card);
+  font-weight: 700;
+}
+
+.skills-section {
+  margin-top: 24px;
+}
+
+.about-skills {
+  margin-top: 24px;
+}
+
+.skills-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+
+.skill-list {
+  background: rgba(233, 227, 220, 0.05);
+  backdrop-filter: blur(12px);
+  outline: 2px solid var(--skills-bar);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.skill-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.skill-list-icon {
+  font-family: 'Bowlby One', sans-serif;
+  font-size: 12px;
+  color: var(--about-card);
+  line-height: 1.2;
+  min-width: 22px;
+}
+
+.skill-list-item h4 {
+  font-family: 'Bowlby One', sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.skill-list-item p {
+  font-size: 12px;
+  color: #A0A0A0;
+  line-height: 1.4;
+}
+
+/* Правая колонка */
+.about-approach {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.approach-banner {
+  background: var(--about-card);
+  color: var(--about-card-color);
+  border-radius: 16px;
+  padding: 22px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.approach-banner p {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.approach-arrow {
+  font-size: 22px;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+
+.approach-columns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  background: var(--approach-columns);
+  backdrop-filter: blur(12px);
+  outline: 2px solid var(--skills-bar);
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.approach-col h5 {
+  font-family: 'Archivo Black', sans-serif;
+  font-size: 14px;
+  color: var(--about-card);
+  margin-bottom: 8px;
+}
+
+.approach-col p {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #D4D4D4;
+}
+
+.about-cta {
+  margin-top: 24px;
+}
+
+.about-cta-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.about-cta-text {
+  background: rgba(233, 227, 220, 0.05);
+  backdrop-filter: blur(12px);
+  outline: 2px solid var(--skills-bar);
+  border-radius: 16px;
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+
+.about-cta-text p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #D4D4D4;
+}
+
+.resume-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: var(--about-card);
+  color: var(--about-card-color);
+  border-radius: 16px;
+  padding: 28px;
+  text-decoration: none;
+  font-family: 'Bowlby One', sans-serif;
+  font-size: 22px;
+  line-height: 1.05;
+  transition: transform 0.25s ease;
+}
+
+.resume-btn:hover {
+  transform: translateY(-4px);
+}
+
+.resume-icon {
+  font-size: 26px;
+  line-height: 1;
+}
+
+.about-bigphoto {
+  margin-top: 24px;
+  margin-bottom: 40px;
+}
+
+.bigphoto-wrap {
+  border-radius: 16px;
+  overflow: hidden;
+  outline: 2px solid var(--skills-bar);
+}
+
+.bigphoto-wrap img {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 520px;
+  object-fit: cover;
 }
