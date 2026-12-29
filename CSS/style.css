@@ -20,17 +20,37 @@
   --approach-columns: rgba(233, 227, 220, 0.05);
 }
 
+::selection {
+  background: #757575;
+  color: #ffffff;
+}
+
 body {
-  background-color: var(--body);
-  background-image: url(../IMG/Background.svg);
-  background-repeat: no-repeat;
-  background-position: top center;
-  background-size: 1140px auto;
+  background-color: #1E1E1E;
   color: var(--body-color);
   font-family: 'Inter', sans-serif;
   line-height: 1.5;
   overflow-x: hidden;
+  margin: 0;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: -40px;
   z-index: -1;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 120px 120px;
+
+  mask-image: radial-gradient(ellipse at center, #000 40%, transparent 70%);
+
+  transform: translate3d(var(--bg-x, 0px), var(--bg-y, 0px), 0);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
 }
 
 .container {
@@ -116,7 +136,8 @@ color: var(--nav-active);
   position: relative;
   margin: 40px 0;
   text-align: center;
-  background-image: url(/IMG/Scroll.svg);
+  background-image: url(/IMG/Scroll.png);
+  background-size: 16px;
   background-repeat: no-repeat;
   background-position: 60px;
 }
@@ -304,7 +325,7 @@ color: var(--nav-active);
 
 .recent-projects {
   padding: 60px 0 80px;
-  background-image: url(/IMG/Designs\(3\).svg);
+  background-image: url(/IMG/Designs\(3\).png);
   background-position:120px;
   background-position: top;
   background-size: contain;
@@ -380,6 +401,12 @@ color: var(--nav-active);
   color: #fff;
   line-height: 1.1;
   margin-bottom: 8px;
+}
+
+.pr-git-title {
+  text-decoration: none;
+  -webkit-text-stroke: 0;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .pr-category {
@@ -469,6 +496,11 @@ color: var(--nav-active);
   border: none;
   text-decoration: none;
   cursor: pointer;
+  
+}
+
+.btn_cta:hover {
+  transform: translateY(-2px);
 }
 
 footer {
@@ -603,12 +635,7 @@ footer {
 
 /* СТРАНИЦА PROJECTS */
 
-.projects {
-  background-image: url(../IMG/Background.svg);
-  background-repeat: no-repeat;
-  background-size: 1140px auto;
-  background-position: center bottom;   /* вместо top center */
-}
+
 
 
 .cta-projectd {
@@ -858,4 +885,34 @@ footer {
   display: block;
   max-height: 520px;
   object-fit: cover;
+}
+
+.secret {
+  text-decoration: none;
+  color: #D4D4D4;
+  cursor: text;
+}
+
+.card-section {
+  background-image: url(/IMG/Frame\ 2.svg);
+  background-size: 85%;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  min-height: 90vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-variant: small-caps;
+  font-family: 'Archivo Black', sans-serif;
+}
+
+.card-secret {
+  font-family: 'Pacifico&display=swap';
+  background: var(--header);
+  backdrop-filter: blur(10px);
+  outline: 1px solid #4D4D4D;
+  padding: 20px 15%;
+  border-radius: 50px;
+
 }

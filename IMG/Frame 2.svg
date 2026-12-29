@@ -1,0 +1,37 @@
+<svg width="2245" height="1355" viewBox="0 0 2245 1355" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect x="345.187" y="970.668" width="305" height="305" transform="rotate(17.8555 345.187 970.668)" fill="url(#pattern0_2207_65)"/>
+<rect x="1899.74" y="1045.03" width="305" height="305" transform="rotate(-7.971 1899.74 1045.03)" fill="url(#pattern1_2207_65)"/>
+<rect x="1793.93" y="555.534" width="305" height="305" transform="rotate(1.57726 1793.93 555.534)" fill="url(#pattern2_2207_65)"/>
+<rect x="1751.4" width="305" height="305" transform="rotate(1.57726 1751.4 0)" fill="url(#pattern3_2207_65)"/>
+<rect x="1264.83" y="108.364" width="305" height="305" transform="rotate(24.7029 1264.83 108.364)" fill="url(#pattern4_2207_65)"/>
+<rect x="810.548" y="693.574" width="305" height="305" transform="rotate(-10.9673 810.548 693.574)" fill="url(#pattern5_2207_65)"/>
+<rect x="274" y="35" width="305" height="305" fill="url(#pattern6_2207_65)"/>
+<rect y="435.501" width="305" height="305" transform="rotate(-18.2473 0 435.501)" fill="url(#pattern7_2207_65)"/>
+<defs>
+<pattern id="pattern0_2207_65" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_2207_65" transform="scale(0.00195312)"/>
+</pattern>
+<pattern id="pattern1_2207_65" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_2207_65" transform="scale(0.00195312)"/>
+</pattern>
+<pattern id="pattern2_2207_65" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_2207_65" transform="scale(0.00195312)"/>
+</pattern>
+<pattern id="pattern3_2207_65" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_2207_65" transform="scale(0.00195312)"/>
+</pattern>
+<pattern id="pattern4_2207_65" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_2207_65" transform="scale(0.00195312)"/>
+</pattern>
+<pattern id="pattern5_2207_65" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_2207_65" transform="scale(0.00195312)"/>
+</pattern>
+<pattern id="pattern6_2207_65" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_2207_65" transform="scale(0.00195312)"/>
+</pattern>
+<pattern id="pattern7_2207_65" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_2207_65" transform="scale(0.00195312)"/>
+</pattern>
+<image id="image0_2207_65" width="512" height="512" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIAAgMAAACJFjxpAAAADFBMVEUAAAD/UFD///+bAnBphQ+yAAAAAXRSTlMAQObYZgAAAS1JREFUeNrtzsENgDAMBME0SZM0Cb+8AgIRrBPMvm3dtCZJkiRJkiRJkiRJBy2nzfkAAAAAAAAAAAAAAAAAAAAAAAAASAQsBQEAAAAAAAAAAAAAAAAAAAAAAAAkAkZna6+AAgAAAAAAAAAAAAAAAAAAAAAAABAJqAgAAAAAAAAAAAAAAAAAAAAAAADgr4CtBwAAAAAAAAAAAAAAAAAAAAAAAJADaAWU01kAAAAAAAAAAAAAAAAAAAAAAACAIMBsyu1ZAAAAAAAAAAAAAAAAAAAAAAAAgCDAE8qUWQAAAAAAAAAAAAAAAAAAAAAAAIAgwFXKa7MAAAAAAAAAAAAAAAAAAAAAAAAAQYARpXQWAAAAAAAAAAAAAAAAAAAAAAAAIAggSZIkSZIkSZIk6UPt8w1MEM8k62UAAAAASUVORK5CYII="/>
+</defs>
+</svg>
